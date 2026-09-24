@@ -6,6 +6,7 @@ use JetBrains\PhpStorm\NoReturn;
 use Repository\SystemRightsRepo;
 use Repository\UserRightsRepo;
 use Repository\UsersRepo;
+use Throwable;
 use Tigress\Controller;
 use Twig\Error\LoaderError;
 use Twig\Error\RuntimeError;
@@ -15,8 +16,8 @@ use Twig\Error\SyntaxError;
  * Class UsersCrudController (PHP version 8.5)
  *
  * @author Rudy Mas <rudy.mas@rudymas.be>
- * @copyright 2025-2026 Rudy Mas (https://rudymas.be)
- * @license https://opensource.org/licenses/GPL-3.0 GNU General Public License, version 3 (GPL-3.0)
+ * @copyright 2025-2026 Rudy Mas (https://www.rudymas.be)
+ * @license Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
  * @version 2026.02.27.0
  * @package Tigress\Users
  */
@@ -66,6 +67,7 @@ class UsersCrudController extends Controller
      * Save user
      *
      * @return void
+     * @throws Throwable
      */
     #[NoReturn] public function saveUser(): void
     {
@@ -91,6 +93,7 @@ class UsersCrudController extends Controller
      *
      * @param array $args
      * @return void
+     * @throws Throwable
      */
     #[NoReturn] public function saveUserRights(array $args): void
     {
@@ -139,6 +142,7 @@ class UsersCrudController extends Controller
      * Delete user
      *
      * @return void
+     * @throws Throwable
      */
     #[NoReturn] public function deleteUser(): void
     {
@@ -155,6 +159,7 @@ class UsersCrudController extends Controller
      * Undelete user
      *
      * @return void
+     * @throws Throwable
      */
     #[NoReturn] public function undeleteUser(): void
     {
