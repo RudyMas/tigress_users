@@ -4,7 +4,7 @@ namespace Controller\users;
 
 use JetBrains\PhpStorm\NoReturn;
 use Repository\SystemRightsRepo;
-use Repository\UserRightsRepo;
+use Repository\UsersRightsRepo;
 use Repository\UsersRepo;
 use Throwable;
 use Tigress\Controller;
@@ -18,7 +18,7 @@ use Twig\Error\SyntaxError;
  * @author Rudy Mas <rudy.mas@rudymas.be>
  * @copyright 2025-2026 Rudy Mas (https://www.rudymas.be)
  * @license Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
- * @version 2026.02.27.0
+ * @version 2026.10.08.0
  * @package Tigress\Users
  */
 class UsersCrudController extends Controller
@@ -53,7 +53,7 @@ class UsersCrudController extends Controller
             $usersData = $users->getAll(null , "active = {$active}");
         }
 
-        $userRights = new UserRightsRepo();
+        $userRights = new UsersRightsRepo();
         $userRights->loadAll('id');
 
         foreach ($usersData as &$user) {

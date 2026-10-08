@@ -3,7 +3,7 @@
 namespace Controller\users;
 
 use Repository\SystemRightsRepo;
-use Repository\UserRightsRepo;
+use Repository\UsersRightsRepo;
 use Repository\UsersRepo;
 use Tigress\Controller;
 use Twig\Error\LoaderError;
@@ -16,7 +16,7 @@ use Twig\Error\SyntaxError;
  * @author Rudy Mas <rudy.mas@rudymas.be>
  * @copyright 2025-2026 Rudy Mas (https://www.rudymas.be)
  * @license Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
- * @version 2026.03.23.0
+ * @version 2026.10.08.0
  * @package Tigress\Users
  */
 class UsersController extends Controller
@@ -69,7 +69,7 @@ class UsersController extends Controller
 
         TWIG->render('users/edit.twig', [
             'user' => $users->current(),
-            'selectOptiesRights' => new UserRightsRepo()->getOptions($users->current()->access_level, false, 'name'),
+            'selectOptiesRights' => new UsersRightsRepo()->getOptions($users->current()->access_level, false, 'name'),
         ]);
     }
 

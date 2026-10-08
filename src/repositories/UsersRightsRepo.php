@@ -5,9 +5,9 @@ namespace Repository;
 use Tigress\Repository;
 
 /**
- * Repository for user rights table
+ * Repository for users rights table
  */
-class UserRightsRepo extends Repository
+class UsersRightsRepo extends Repository
 {
     public function __construct()
     {
