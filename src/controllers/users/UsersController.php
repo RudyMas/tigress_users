@@ -11,12 +11,12 @@ use Twig\Error\RuntimeError;
 use Twig\Error\SyntaxError;
 
 /**
- * Class UsersController (PHP version 8.5)
+ * Class UsersController (PHP version 8.6)
  *
  * @author Rudy Mas <rudy.mas@rudymas.be>
  * @copyright 2025-2026 Rudy Mas (https://www.rudymas.be)
  * @license Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
- * @version 2026.10.08.0
+ * @version 2026.11.26.0
  * @package Tigress\Users
  */
 class UsersController extends Controller
